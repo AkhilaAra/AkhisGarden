@@ -22,37 +22,37 @@ body {
     width:50vw;
     overflow-y:auto;
     height:100vh;
+    background-color: rgb(226, 255, 245);
 }
 
 .one {
-    background-color: aquamarine;
+    
 }
 
 .two {
-    background-color: cadetblue;
+    
 }
 
 .three {
-    background-color: goldenrod;
-    font-size: 40px;
+    font-size: 50px;
 }
 
 .four {
-    background-color: mediumseagreen;
+
 }
 
 .five {
-    background-color: aquamarine;
+   
 }
 
 .six {
-    background-color: cadetblue;
+    
 }
 
 .seven {
-    background-color: goldenrod;
+    font-size: 50px;
 }
 
 .eight {
-    background-color: mediumseagreen;
+    
 }
